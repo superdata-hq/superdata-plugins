@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const scriptDir = dirname(fileURLToPath(import.meta.url));
 const repoRoot = resolve(scriptDir, "..");
 const endpoint = "https://api.superdata.so/mcp";
-const repository = "https://github.com/superdata-hq/superdata-plugins";
+const repository = "https://gitlab.com/superdata-hq/superdata-plugins";
 const pluginSchema = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json";
 const mcpSchema = "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json";
 const pluginTopLevelFields = new Set([
