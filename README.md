@@ -32,6 +32,23 @@ codex plugin marketplace add https://gitlab.com/superdata-hq/superdata-plugins -
 
 Complete browser sign-in, fully reopen Codex, and start a new task. This installs the plugin package, enables the bundled Superdata skill, connects the hosted MCP server, and starts OAuth sign-in.
 
+### Cursor
+
+Open Cursor Settings, choose Tools & MCP, and add Superdata to your global `~/.cursor/mcp.json` or project `.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "superdata": {
+      "type": "streamable-http",
+      "url": "https://api.superdata.so/mcp"
+    }
+  }
+}
+```
+
+Save the file, return to Tools & MCP, connect Superdata, and complete browser sign-in with your approved Superdata account.
+
 ### Agent Plugins-compatible clients
 
 Use an Agent Plugins-compatible client that supports Agent Skills and Streamable HTTP MCP servers. Add this repository as a plugin package, then enable the `superdata` plugin.
