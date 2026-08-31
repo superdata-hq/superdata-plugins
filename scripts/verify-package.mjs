@@ -65,7 +65,7 @@ assertKeys(plugin, pluginTopLevelFields, "plugin.json");
 assert(plugin.$schema === pluginSchema, "plugin.json must target Agent Plugins 1.0.0");
 assert(plugin.name === "superdata", "Unexpected plugin name");
 assert(/^(?!.*(?:--|\\.\\.))[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/.test(plugin.name), "Plugin name is invalid");
-assert(plugin.version === "5.1.0", "Agent Plugins release must be version 5.1.0");
+assert(plugin.version === "5.2.0", "Agent Plugins release must be version 5.2.0");
 assert(packageManifest.version === plugin.version, "Package and plugin versions must match");
 assertString(plugin.description, "Plugin description");
 assert(plugin.repository === repository, "Repository is wrong");

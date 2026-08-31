@@ -17,7 +17,7 @@ terminal command to imitate an MCP call.
    - Companies: `superdata_search_companies`, `superdata_match_company`,
      `superdata_research_company`, `superdata_get_company_trends`, and
      `superdata_find_similar_companies`.
-   - People: `superdata_search_people`, `superdata_find_company_people`,
+   - People: `superdata_find_leads`, `superdata_search_people`, `superdata_find_company_people`,
      `superdata_find_employment_transitions`, and
      `superdata_find_decision_makers`.
    - Analysis: `superdata_analyze_company_growth`,
@@ -39,6 +39,10 @@ terminal command to imitate an MCP call.
 6. Remove stale roles, mismatched employers, duplicates, and records failing
    required filters. Continue distinct, justified research until the requested
    count is reached or covered sources are exhausted; do not impose an artificial call, provider, or credit ceiling.
+   Use `superdata_find_leads` instead of broad keyword people search whenever the
+   request combines structured title, location, industry, skill, seniority,
+   employer, or company-size criteria. Treat compensation as a separate
+   validation requirement rather than a professional-profile filter.
 7. Return a concise Markdown table with applied filters, qualified count,
    evidence gaps, time range, fit, confidence, and unavailable values. Use
    `superdata_render_people_results`, `superdata_render_company_results`,
