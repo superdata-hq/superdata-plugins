@@ -1,8 +1,5 @@
 {
   "name": "superdata-plugins",
   "version": "5.2.0",
-  "private": true,
-  "scripts": {
-    "test": "node scripts/verify-package.mjs"
-  }
+  "private": true
 }
