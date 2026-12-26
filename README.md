@@ -25,7 +25,7 @@ Superdata connects an approved account to company, people, funding, jobs, audien
 Run this command on the computer where you use Codex:
 
 ```sh
-codex plugin marketplace add https://gitlab.com/superdata-hq/superdata-plugins --ref main \
+codex plugin marketplace add https://github.com/superdata-hq/superdata-plugins --ref main \
   && codex plugin add superdata@superdata \
   && codex mcp login superdata
 ```

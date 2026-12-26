@@ -8,7 +8,7 @@
     "url": "https://superdata.so"
   },
   "homepage": "https://superdata.so",
-  "repository": "https://gitlab.com/superdata-hq/superdata-plugins",
+  "repository": "https://github.com/superdata-hq/superdata-plugins",
   "keywords": ["b2b-data", "company-intelligence", "people-intelligence", "prospecting", "enrichment"],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
